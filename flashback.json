@@ -3,147 +3,192 @@
     "name": "scenes",
     "scenes": [
       {
-        "name": "new_scene_001",
-        "reference_clip": {
-          "start": "PT2.36S",
-          "end": "PT12.04S"
-        }
+        "name": "cutscenes",
+        "scenes": [
+          {
+            "name": "intro_daphne",
+            "reference_clip": {
+              "start": "PT2.36S",
+              "end": "PT12.04S"
+            }
+          },
+          {
+            "name": "intro_main",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT12.96S",
+                  "end": "PT21.28S"
+                }
+              },
+              {
+                "name": "part_2",
+                "reference_clip": {
+                  "start": "PT21.32S",
+                  "end": "PT25S"
+                }
+              },
+              {
+                "name": "part_3",
+                "reference_clip": {
+                  "start": "PT25.04S",
+                  "end": "PT32.2S"
+                }
+              },
+              {
+                "name": "part_4",
+                "reference_clip": {
+                  "start": "PT32.24S",
+                  "end": "PT42.68S"
+                }
+              },
+              {
+                "name": "part_5",
+                "reference_clip": {
+                  "start": "PT42.72S",
+                  "end": "PT52.08S"
+                }
+              }
+            ]
+          },
+          {
+            "name": "main_screen",
+            "reference_clip": {
+              "start": "PT54.72S",
+              "end": "PT2M35.6S"
+            }
+          },
+          {
+            "name": "intro_level_1",
+            "reference_clip": {
+              "start": "PT2M36.04S",
+              "end": "PT2M44.52S"
+            }
+          },
+          {
+            "name": "grab_cube",
+            "reference_clip": {
+              "start": "PT2M58.08S",
+              "end": "PT3M3.04S"
+            }
+          },
+          {
+            "name": "play_cube",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT3M13.56S",
+                  "end": "PT3M22.6S"
+                }
+              },
+              {
+                "name": "part_2",
+                "reference_clip": {
+                  "start": "PT3M22.64S",
+                  "end": "PT3M26.2S"
+                }
+              },
+              {
+                "name": "part_3",
+                "reference_clip": {
+                  "start": "PT3M26.4S",
+                  "end": "PT4M30.28S"
+                }
+              }
+            ]
+          }
+        ]
       },
       {
-        "name": "new_scene_002",
-        "reference_clip": {
-          "start": "PT12.96S",
-          "end": "PT21.28S"
-        }
+        "name": "level_01",
+        "scenes": [
+          {
+            "name": "screen_0_1",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT2M44.96S",
+                  "end": "PT2M53.24S"
+                }
+              },
+              {
+                "name": "part_2",
+                "reference_clip": {
+                  "start": "PT4M34.16S",
+                  "end": "PT4M49.36S"
+                }
+              }
+            ]
+          },
+          {
+            "name": "screen_0_2",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT4M50.72S",
+                  "end": "PT4M53.32S"
+                }
+              }
+            ]
+          },
+          {
+            "name": "screen_0_3",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT4M54.72S",
+                  "end": "PT5M5.76S"
+                }
+              }
+            ]
+          },
+          {
+            "name": "screen_1_1",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT2M54.84S",
+                  "end": "PT2M57.76S"
+                }
+              },
+              {
+                "name": "part_2",
+                "reference_clip": {
+                  "start": "PT3M3.24S",
+                  "end": "PT3M13.48S"
+                }
+              },
+              {
+                "name": "part_3",
+                "reference_clip": {
+                  "start": "PT4M30.36S",
+                  "end": "PT4M32.76S"
+                }
+              }
+            ]
+          },
+          {
+            "name": "screen_1_3",
+            "scenes": [
+              {
+                "name": "part_1",
+                "reference_clip": {
+                  "start": "PT5M7.2S",
+                  "end": "PT5M16.64S"
+                }
+              }
+            ]
+          }
+        ]
       },
       {
-        "name": "new_scene_003",
-        "reference_clip": {
-          "start": "PT21.32S",
-          "end": "PT25S"
-        }
-      },
-      {
-        "name": "new_scene_004",
-        "reference_clip": {
-          "start": "PT25.04S",
-          "end": "PT32.2S"
-        }
-      },
-      {
-        "name": "new_scene_005",
-        "reference_clip": {
-          "start": "PT32.24S",
-          "end": "PT42.68S"
-        }
-      },
-      {
-        "name": "new_scene_006",
-        "reference_clip": {
-          "start": "PT42.72S",
-          "end": "PT52.08S"
-        }
-      },
-      {
-        "name": "new_scene_007",
-        "reference_clip": {
-          "start": "PT52.12S",
-          "end": "PT54.68S"
-        }
-      },
-      {
-        "name": "new_scene_008",
-        "reference_clip": {
-          "start": "PT54.72S",
-          "end": "PT2M35.6S"
-        }
-      },
-      {
-        "name": "new_scene_009",
-        "reference_clip": {
-          "start": "PT2M36.04S",
-          "end": "PT2M44.52S"
-        }
-      },
-      {
-        "name": "new_scene_010",
-        "reference_clip": {
-          "start": "PT2M44.96S",
-          "end": "PT2M53.24S"
-        }
-      },
-      {
-        "name": "new_scene_011",
-        "reference_clip": {
-          "start": "PT2M54.84S",
-          "end": "PT2M57.76S"
-        }
-      },
-      {
-        "name": "new_scene_012",
-        "reference_clip": {
-          "start": "PT2M58.08S",
-          "end": "PT3M3.04S"
-        }
-      },
-      {
-        "name": "new_scene_013",
-        "reference_clip": {
-          "start": "PT3M3.24S",
-          "end": "PT3M13.48S"
-        }
-      },
-      {
-        "name": "new_scene_014",
-        "reference_clip": {
-          "start": "PT3M13.56S",
-          "end": "PT3M22.6S"
-        }
-      },
-      {
-        "name": "new_scene_015",
-        "reference_clip": {
-          "start": "PT3M22.64S",
-          "end": "PT4M30.28S"
-        }
-      },
-      {
-        "name": "new_scene_016",
-        "reference_clip": {
-          "start": "PT4M30.36S",
-          "end": "PT4M32.76S"
-        }
-      },
-      {
-        "name": "new_scene_017",
-        "reference_clip": {
-          "start": "PT4M34.16S",
-          "end": "PT4M49.36S"
-        }
-      },
-      {
-        "name": "new_scene_018",
-        "reference_clip": {
-          "start": "PT4M50.72S",
-          "end": "PT4M53.32S"
-        }
-      },
-      {
-        "name": "new_scene_019",
-        "reference_clip": {
-          "start": "PT4M54.72S",
-          "end": "PT5M5.76S"
-        }
-      },
-      {
-        "name": "new_scene_020",
-        "reference_clip": {
-          "start": "PT5M7.2S",
-          "end": "PT5M16.64S"
-        }
-      },
-      {
-        "name": "new_scene_021",
+        "name": "todo",
         "reference_clip": {
           "start": "PT5M18.04S",
           "end": "PT2H23M32.96S"

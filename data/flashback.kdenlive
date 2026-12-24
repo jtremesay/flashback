@@ -34,12 +34,6 @@
   <property name="kdenlive:kextractor">1</property>
   <property name="kdenlive:meta.extractor.Bitrate:">128 kb/s</property>
   <property name="kdenlive:monitorPosition">0</property>
-  <filter id="filter6">
-   <property name="iec_scale">0</property>
-   <property name="prefix">meta.audio.track.-1.audio_level.</property>
-   <property name="mlt_service">audiolevel</property>
-   <property name="internal_added">237</property>
-  </filter>
  </chain>
  <chain id="chain4" out="02:23:32.960">
   <property name="length">215325</property>
@@ -96,6 +90,23 @@
   <property name="kdenlive:meta.extractor.Bitrate:">131 kb/s</property>
   <property name="kdenlive:monitorPosition">1068</property>
  </chain>
+ <producer id="producer1" in="00:00:00.000" out="02:23:32.960">
+  <property name="length">02:23:33.000</property>
+  <property name="eof">pause</property>
+  <property name="resource">0xff00ffff</property>
+  <property name="aspect_ratio">1</property>
+  <property name="mlt_service">color</property>
+  <property name="kdenlive:clipname">Color Clip</property>
+  <property name="kdenlive:duration">02:23:33:00</property>
+  <property name="xml">was here</property>
+  <property name="seekable">1</property>
+  <property name="kdenlive:folderid">-1</property>
+  <property name="kdenlive:id">6</property>
+  <property name="kdenlive:control_uuid">{fe943175-bf2f-492d-9eee-18d92ad434c3}</property>
+  <property name="mlt_image_format">rgb</property>
+  <property name="kdenlive:clip_type">2</property>
+  <property name="kdenlive:file_hash">bab9c3b6b2b008a268e1955c3dd3b5e1</property>
+ </producer>
  <producer id="producer0" in="00:00:00.000" out="02:28:33.040">
   <property name="length">2147483647</property>
   <property name="eof">continue</property>
@@ -157,7 +168,7 @@
   <property name="kdenlive:audio_track">1</property>
   <property name="kdenlive:trackheight">75</property>
   <property name="kdenlive:timeline_active">1</property>
-  <property name="kdenlive:collapsed">0</property>
+  <property name="kdenlive:collapsed">28</property>
   <property name="kdenlive:thumbs_format"/>
   <property name="kdenlive:audio_rec"/>
   <track hide="video" producer="playlist0"/>
@@ -184,6 +195,21 @@
    <property name="internal_added">237</property>
    <property name="disable">1</property>
   </filter>
+ </tractor>
+ <playlist id="playlist2">
+  <entry in="00:00:00.000" out="02:23:32.960" producer="producer1">
+   <property name="kdenlive:id">6</property>
+  </entry>
+ </playlist>
+ <playlist id="playlist3"/>
+ <tractor id="tractor1" in="00:00:00.000" out="02:23:32.960">
+  <property name="kdenlive:trackheight">75</property>
+  <property name="kdenlive:timeline_active">1</property>
+  <property name="kdenlive:collapsed">28</property>
+  <property name="kdenlive:thumbs_format"/>
+  <property name="kdenlive:audio_rec"/>
+  <track hide="audio" producer="playlist2"/>
+  <track hide="audio" producer="playlist3"/>
  </tractor>
  <chain id="chain1" out="02:23:32.960">
   <property name="length">215325</property>
@@ -242,7 +268,7 @@
   <property name="set.test_audio">1</property>
   <property name="set.test_image">0</property>
  </chain>
- <playlist id="playlist2">
+ <playlist id="playlist4">
   <blank length="00:00:02.360"/>
   <entry in="00:00:02.360" out="00:00:12.040" producer="chain1">
    <property name="kdenlive:id">5</property>
@@ -263,9 +289,7 @@
   <entry in="00:00:42.720" out="00:00:52.080" producer="chain1">
    <property name="kdenlive:id">5</property>
   </entry>
-  <entry in="00:00:52.120" out="00:00:54.680" producer="chain1">
-   <property name="kdenlive:id">5</property>
-  </entry>
+  <blank length="00:00:02.600"/>
   <entry in="00:00:54.720" out="00:02:35.600" producer="chain1">
    <property name="kdenlive:id">5</property>
   </entry>
@@ -293,7 +317,11 @@
   <entry in="00:03:13.560" out="00:03:22.600" producer="chain1">
    <property name="kdenlive:id">5</property>
   </entry>
-  <entry in="00:03:22.640" out="00:04:30.280" producer="chain1">
+  <entry in="00:03:22.640" out="00:03:26.200" producer="chain1">
+   <property name="kdenlive:id">5</property>
+  </entry>
+  <blank length="00:00:00.160"/>
+  <entry in="00:03:26.400" out="00:04:30.280" producer="chain1">
    <property name="kdenlive:id">5</property>
   </entry>
   <blank length="00:00:00.040"/>
@@ -321,16 +349,16 @@
    <property name="kdenlive:id">5</property>
   </entry>
  </playlist>
- <playlist id="playlist3"/>
- <tractor id="tractor1" in="00:00:00.000" out="02:23:32.960">
+ <playlist id="playlist5"/>
+ <tractor id="tractor2" in="00:00:00.000" out="02:23:32.960">
   <property name="kdenlive:trackheight">75</property>
   <property name="kdenlive:timeline_active">1</property>
-  <property name="kdenlive:collapsed">0</property>
+  <property name="kdenlive:collapsed">28</property>
   <property name="kdenlive:track_name">main</property>
   <property name="kdenlive:thumbs_format"/>
   <property name="kdenlive:audio_rec"/>
-  <track hide="audio" producer="playlist2"/>
-  <track hide="audio" producer="playlist3"/>
+  <track hide="audio" producer="playlist4"/>
+  <track hide="audio" producer="playlist5"/>
  </tractor>
  <chain id="chain2" out="02:23:32.960">
   <property name="length">215325</property>
@@ -390,7 +418,7 @@
   <property name="set.test_audio">1</property>
   <property name="set.test_image">0</property>
  </chain>
- <playlist id="playlist4">
+ <playlist id="playlist6">
   <entry in="00:00:00.000" out="00:00:02.320" producer="chain2">
    <property name="kdenlive:id">5</property>
   </entry>
@@ -398,7 +426,11 @@
   <entry in="00:00:12.080" out="00:00:12.920" producer="chain2">
    <property name="kdenlive:id">5</property>
   </entry>
-  <blank length="00:02:22.680"/>
+  <blank length="00:00:39.160"/>
+  <entry in="00:00:52.120" out="00:00:54.680" producer="chain2">
+   <property name="kdenlive:id">5</property>
+  </entry>
+  <blank length="00:01:40.920"/>
   <entry in="00:02:35.640" out="00:02:36.000" producer="chain2">
    <property name="kdenlive:id">5</property>
   </entry>
@@ -422,7 +454,11 @@
   <entry in="00:03:13.520" out="00:03:13.520" producer="chain2">
    <property name="kdenlive:id">5</property>
   </entry>
-  <blank length="00:01:16.760"/>
+  <blank length="00:00:12.680"/>
+  <entry in="00:03:26.240" out="00:03:26.360" producer="chain2">
+   <property name="kdenlive:id">5</property>
+  </entry>
+  <blank length="00:01:03.920"/>
   <entry in="00:04:30.320" out="00:04:30.320" producer="chain2">
    <property name="kdenlive:id">5</property>
   </entry>
@@ -447,19 +483,19 @@
    <property name="kdenlive:id">5</property>
   </entry>
  </playlist>
- <playlist id="playlist5"/>
- <tractor id="tractor2" in="00:00:00.000" out="00:05:18.000">
+ <playlist id="playlist7"/>
+ <tractor id="tractor3" in="00:00:00.000" out="00:05:18.000">
   <property name="kdenlive:trackheight">75</property>
   <property name="kdenlive:timeline_active">1</property>
-  <property name="kdenlive:collapsed">0</property>
+  <property name="kdenlive:collapsed">28</property>
   <property name="kdenlive:track_name">black</property>
   <property name="kdenlive:thumbs_format"/>
   <property name="kdenlive:audio_rec"/>
-  <track hide="audio" producer="playlist4"/>
-  <track hide="audio" producer="playlist5"/>
+  <track hide="both" producer="playlist6"/>
+  <track hide="both" producer="playlist7"/>
  </tractor>
- <tractor id="tractor3" in="00:00:00.000" out="02:23:33.040">
-  <property name="kdenlive:duration">02:23:33:02</property>
+ <tractor id="tractor4" in="00:00:00.000" out="02:23:33.000">
+  <property name="kdenlive:duration">02:23:33.040</property>
   <property name="kdenlive:maxduration">215326</property>
   <property name="kdenlive:clipname">Sequence 1</property>
   <property name="kdenlive:description"/>
@@ -470,21 +506,21 @@
   <property name="kdenlive:clip_type">0</property>
   <property name="kdenlive:file_hash">54bddee41219ab5957782cc038a0ed07</property>
   <property name="kdenlive:folderid">2</property>
-  <property name="kdenlive:sequenceproperties.activeTrack">1</property>
+  <property name="kdenlive:sequenceproperties.activeTrack">3</property>
   <property name="kdenlive:sequenceproperties.audioTarget">-1</property>
   <property name="kdenlive:sequenceproperties.disablepreview">0</property>
   <property name="kdenlive:sequenceproperties.documentuuid">{2e996f0f-1780-4751-b9da-5578693bfa3d}</property>
   <property name="kdenlive:sequenceproperties.hasAudio">1</property>
   <property name="kdenlive:sequenceproperties.hasVideo">1</property>
-  <property name="kdenlive:sequenceproperties.position">7951</property>
-  <property name="kdenlive:sequenceproperties.scrollPos">72</property>
+  <property name="kdenlive:sequenceproperties.position">6758</property>
+  <property name="kdenlive:sequenceproperties.scrollPos">296264</property>
   <property name="kdenlive:sequenceproperties.tracks">2</property>
-  <property name="kdenlive:sequenceproperties.tracksCount">3</property>
+  <property name="kdenlive:sequenceproperties.tracksCount">4</property>
   <property name="kdenlive:sequenceproperties.verticalzoom">1</property>
   <property name="kdenlive:sequenceproperties.videoTarget">0</property>
   <property name="kdenlive:sequenceproperties.zonein">0</property>
   <property name="kdenlive:sequenceproperties.zoneout">75</property>
-  <property name="kdenlive:sequenceproperties.zoom">6</property>
+  <property name="kdenlive:sequenceproperties.zoom">0</property>
   <property name="kdenlive:sequenceproperties.groups">[
 ]
 </property>
@@ -495,6 +531,7 @@
   <track producer="tractor0"/>
   <track producer="tractor1"/>
   <track producer="tractor2"/>
+  <track producer="tractor3"/>
   <transition id="transition0">
    <property name="a_track">0</property>
    <property name="b_track">2</property>
@@ -518,6 +555,17 @@
    <property name="always_active">1</property>
   </transition>
   <transition id="transition2">
+   <property name="a_track">0</property>
+   <property name="b_track">4</property>
+   <property name="compositing">0</property>
+   <property name="distort">0</property>
+   <property name="rotate_center">0</property>
+   <property name="mlt_service">qtblend</property>
+   <property name="kdenlive_id">qtblend</property>
+   <property name="internal_added">237</property>
+   <property name="always_active">1</property>
+  </transition>
+  <transition id="transition3">
    <property name="a_track">0</property>
    <property name="b_track">1</property>
    <property name="duck_threshold">0</property>
@@ -632,7 +680,7 @@
   <property name="kdenlive:docproperties.proxyparams"/>
   <property name="kdenlive:docproperties.proxyresize">640</property>
   <property name="kdenlive:docproperties.seekOffset">30000</property>
-  <property name="kdenlive:docproperties.sessionid">{a9f165e2-2765-4116-9de8-fb8e570857bf}</property>
+  <property name="kdenlive:docproperties.sessionid">{843ae2a6-46ef-488d-a6dd-cee4f6582e4a}</property>
   <property name="kdenlive:docproperties.storagetype">1</property>
   <property name="kdenlive:docproperties.tag1">#ff0000:Red</property>
   <property name="kdenlive:docproperties.tag2">#00ff00:Green</property>
@@ -1026,8 +1074,8 @@
             "lastCloseReason": 2,
             "lastPosition": {
                 "lastFloatingGeometry": {
-                    "height": 33,
-                    "width": 9,
+                    "height": 7,
+                    "width": 1,
                     "x": 7,
                     "y": 42
                 },
@@ -1156,13 +1204,13 @@
         }
     ],
     "closedDockWidgets": [
-        "project_bin",
+        "library",
         "subtitles",
         "textedit",
         "timeremap",
         "markers",
         "audiospectrum",
-        "clipmonitor",
+        "clip_properties",
         "notes_widget",
         "media_browser",
         "onlineresources",
@@ -1196,7 +1244,7 @@
                             "notes_widget"
                         ],
                         "geometry": {
-                            "height": 574,
+                            "height": 572,
                             "width": 1024,
                             "x": 890,
                             "y": 0
@@ -1208,7 +1256,7 @@
                         "options": 0
                     },
                     "3960": {
-                        "currentTabIndex": 3,
+                        "currentTabIndex": 0,
                         "dockWidgets": [
                             "project_bin",
                             "transition_list",
@@ -1217,7 +1265,7 @@
                             "undo_history"
                         ],
                         "geometry": {
-                            "height": 574,
+                            "height": 572,
                             "width": 399,
                             "x": 0,
                             "y": 0
@@ -1225,7 +1273,7 @@
                         "id": "3960",
                         "isNull": false,
                         "mainWindowUniqueName": "KdenliveKDDock",
-                        "objectName": "clip_properties",
+                        "objectName": "project_bin",
                         "options": 0
                     },
                     "4139": {
@@ -1237,10 +1285,10 @@
                             "subtitles"
                         ],
                         "geometry": {
-                            "height": 342,
+                            "height": 344,
                             "width": 212,
                             "x": 1702,
-                            "y": 574
+                            "y": 572
                         },
                         "id": "4139",
                         "isNull": false,
@@ -1249,13 +1297,13 @@
                         "options": 0
                     },
                     "4275": {
-                        "currentTabIndex": 1,
+                        "currentTabIndex": 0,
                         "dockWidgets": [
                             "clipmonitor",
                             "library"
                         ],
                         "geometry": {
-                            "height": 574,
+                            "height": 572,
                             "width": 491,
                             "x": 399,
                             "y": 0
@@ -1263,7 +1311,7 @@
                         "id": "4275",
                         "isNull": false,
                         "mainWindowUniqueName": "KdenliveKDDock",
-                        "objectName": "library",
+                        "objectName": "clipmonitor",
                         "options": 0
                     },
                     "4337": {
@@ -1272,10 +1320,10 @@
                             "timeline"
                         ],
                         "geometry": {
-                            "height": 342,
+                            "height": 344,
                             "width": 1702,
                             "x": 0,
-                            "y": 574
+                            "y": 572
                         },
                         "id": "4337",
                         "isNull": false,
@@ -1338,7 +1386,7 @@
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 574,
+                                                    "height": 572,
                                                     "width": 399,
                                                     "x": 0,
                                                     "y": 0
@@ -1348,10 +1396,10 @@
                                                     "width": 524295
                                                 },
                                                 "minSize": {
-                                                    "height": 150,
+                                                    "height": 154,
                                                     "width": 267
                                                 },
-                                                "percentageWithinParent": 0.2084639498432602
+                                                "percentageWithinParent": 0.20892018779342722
                                             }
                                         },
                                         {
@@ -1360,7 +1408,7 @@
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 574,
+                                                    "height": 572,
                                                     "width": 491,
                                                     "x": 399,
                                                     "y": 0
@@ -1373,7 +1421,7 @@
                                                     "height": 244,
                                                     "width": 328
                                                 },
-                                                "percentageWithinParent": 0.25653082549634276
+                                                "percentageWithinParent": 0.2566510172143975
                                             }
                                         },
                                         {
@@ -1382,7 +1430,7 @@
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 574,
+                                                    "height": 572,
                                                     "width": 1024,
                                                     "x": 890,
                                                     "y": 0
@@ -1395,7 +1443,7 @@
                                                     "height": 336,
                                                     "width": 467
                                                 },
-                                                "percentageWithinParent": 0.5350052246603971
+                                                "percentageWithinParent": 0.5344287949921753
                                             }
                                         },
                                         {
@@ -1530,7 +1578,7 @@
                                     "orientation": 1,
                                     "sizingInfo": {
                                         "geometry": {
-                                            "height": 574,
+                                            "height": 572,
                                             "width": 1914,
                                             "x": 0,
                                             "y": 0
@@ -1543,7 +1591,7 @@
                                             "height": 336,
                                             "width": 1062
                                         },
-                                        "percentageWithinParent": 0.6266375545851528
+                                        "percentageWithinParent": 0.6244541484716157
                                     }
                                 },
                                 {
@@ -1554,7 +1602,7 @@
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 342,
+                                                    "height": 344,
                                                     "width": 1702,
                                                     "x": 0,
                                                     "y": 0
@@ -1576,17 +1624,17 @@
                                             "isVisible": true,
                                             "sizingInfo": {
                                                 "geometry": {
-                                                    "height": 342,
+                                                    "height": 344,
                                                     "width": 212,
                                                     "x": 1702,
                                                     "y": 0
                                                 },
                                                 "maxSizeHint": {
-                                                    "height": 524331,
+                                                    "height": 524321,
                                                     "width": 524348
                                                 },
                                                 "minSize": {
-                                                    "height": 144,
+                                                    "height": 124,
                                                     "width": 141
                                                 },
                                                 "percentageWithinParent": 0.11076280041797283
@@ -1598,10 +1646,10 @@
                                     "orientation": 1,
                                     "sizingInfo": {
                                         "geometry": {
-                                            "height": 342,
+                                            "height": 344,
                                             "width": 1914,
                                             "x": 0,
-                                            "y": 574
+                                            "y": 572
                                         },
                                         "maxSizeHint": {
                                             "height": 524314,
@@ -1611,7 +1659,7 @@
                                             "height": 131,
                                             "width": 221
                                         },
-                                        "percentageWithinParent": 0.37336244541484714
+                                        "percentageWithinParent": 0.37554585152838427
                                     }
                                 }
                             ],
@@ -1704,10 +1752,11 @@
   <property name="xml_retain">1</property>
   <entry in="00:00:00.000" out="02:23:33.000" producer="chain3"/>
   <entry in="00:00:00.000" out="02:23:32.960" producer="chain4"/>
-  <entry in="00:00:00.000" out="02:23:33.040" producer="tractor3"/>
+  <entry in="00:00:00.000" out="02:23:32.960" producer="producer1"/>
+  <entry in="00:00:00.000" out="02:23:33.040" producer="tractor4"/>
  </playlist>
- <tractor id="tractor4" in="00:00:00.000" out="02:23:33.040">
+ <tractor id="tractor5" in="00:00:00.000" out="02:23:33.000">
   <property name="kdenlive:projectTractor">1</property>
-  <track in="00:00:00.000" out="02:23:33.040" producer="tractor3"/>
+  <track in="00:00:00.000" out="02:23:33.000" producer="tractor4"/>
  </tractor>
 </mlt>
