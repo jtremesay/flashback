@@ -1,0 +1,10 @@
+VIDEO_ID = wNTnRM77XuE
+
+rule download_youtube
+  command = yt-dlp -f $format -o $out "https://www.youtube.com/watch?v=$VIDEO_ID"
+
+build flashback_44k.m4a: download_youtube
+  format = 140
+
+build flashback_720p.mp4: download_youtube
+  format = 136
