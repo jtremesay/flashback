@@ -10,5 +10,5 @@ wheels/
 .venv
 
 # Ignore medias
-data/original/flashback_*.m4a
-data/original/flashback_*.mp4
+data/reference/flashback_*.m4a
+data/reference/flashback_*.mp4
