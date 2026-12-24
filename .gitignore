@@ -9,6 +9,11 @@ wheels/
 # Virtual environments
 .venv
 
+# Ninja build files
+.ninja_log
+.ninja_lock
+
 # Ignore medias
-data/reference/flashback_*.m4a
-data/reference/flashback_*.mp4
+data/reference/*.m4a
+data/reference/*.mp4
+scenes/**/reference.mp4
