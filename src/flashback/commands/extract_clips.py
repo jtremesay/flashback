@@ -50,11 +50,8 @@ def extract_clips_from_root(kdenlive_file: Path) -> list[Clip]:
 
 def main(argv: Iterable[str] | None = None):
     project_dir = Path.cwd()
-    project_file = project_dir / "flashback.json"
-
-    print(f"Loading project from {project_file}")
     try:
-        project = Project.load(project_file)
+        project = Project.load()
     except FileNotFoundError as e:
         print(f"Failed to load project file: {e}")
         return
@@ -101,4 +98,4 @@ def main(argv: Iterable[str] | None = None):
             project.scenes.create_scene(
                 name=f"new_scene_{count:03}", reference_clip=extracted_clip
             )
-    project.save(project_file)
+    project.save()

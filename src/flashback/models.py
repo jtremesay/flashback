@@ -63,13 +63,22 @@ type SceneOrGroupList = list[SceneOrGroup]
 
 class Project(BaseModel):
     scenes: Group = Field(default_factory=lambda: Group(name="scenes"))
+    _load_file_path: Path | None = None
 
     @classmethod
-    def load(cls, file_path: Path) -> Self:
+    def load(cls, file_path: Path = Path("flashback.json")) -> Self:
         with file_path.open() as f:
-            return cls.model_validate_json(f.read())
+            p = cls.model_validate_json(f.read())
+            p._load_file_path = file_path
+            return p
 
-    def save(self, file_path: Path) -> None:
+    def save(self, file_path: Path | None = None) -> None:
+        if file_path is None:
+            if self._load_file_path is None:
+                raise ValueError("No file path specified and no file was loaded")
+
+            file_path = self._load_file_path
+
         tmp_file_path = file_path.with_suffix(".tmp")
         with tmp_file_path.open("w") as f:
             f.write(self.model_dump_json(indent=2))
