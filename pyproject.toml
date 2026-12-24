@@ -4,13 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Jonathan Tremesaygues", email = "jonathan@tremesaygues.eu" }
+    { name = "Jonathan Tremesaygues", email = "jonathan@tremesaygues.eu" },
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
-flashback = "flashback:main"
+#flashback = "flashback:main"
+flashback-extract-clips = "flashback.commands.extract_clips:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]

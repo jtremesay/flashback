@@ -1,2 +1,2 @@
-def main() -> None:
-    print("Hello from flashback!")
+# def main() -> None:
+#     print("Hello from flashback!")
