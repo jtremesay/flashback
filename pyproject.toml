@@ -8,12 +8,15 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "jinja2>=3.1.6",
     "pydantic>=2.14.4",
 ]
 
 [project.scripts]
 #flashback = "flashback:main"
 flashback-extract-clips = "flashback.commands.extract_clips:main"
+flashback-ninja = "flashback.commands.ninja:main"
+
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
