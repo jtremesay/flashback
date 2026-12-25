@@ -14,7 +14,7 @@ rule create_dir
   command = mkdir -p $out
 
 rule extract_clip
-  command = ffmpeg -y -i "$in" -ss "$start" -to "$end" -vf "fps=25,crop=$crop" -an -c:v libx264 "$out"
+  command = ffmpeg -y -i "$in" -ss "$start" -to "$end" -vf "crop=$crop" -an -c:v libx264 "$out"
 
 rule download_youtube
   command = yt-dlp -f $format -o $out "https://www.youtube.com/watch?v=$VIDEO_ID"

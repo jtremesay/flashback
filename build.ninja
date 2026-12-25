@@ -8,7 +8,7 @@ rule create_dir
   command = mkdir -p $out
 
 rule extract_clip
-  command = ffmpeg -y -i "$in" -ss "$start" -to "$end" -vf "fps=25,crop=$crop" -an -c:v libx264 "$out"
+  command = ffmpeg -y -i "$in" -ss "$start" -to "$end" -vf "crop=$crop" -an -c:v libx264 "$out"
 
 rule download_youtube
   command = yt-dlp -f $format -o $out "https://www.youtube.com/watch?v=$VIDEO_ID"
@@ -25,42 +25,42 @@ build scenes/cutscenes/intro_daphne: create_dir
 build scenes/cutscenes/intro_daphne/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_daphne
     start=0:00:02.360000
     end=0:00:12.040000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/intro_main/part_1: create_dir 
 
 build scenes/cutscenes/intro_main/part_1/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_main/part_1
     start=0:00:12.960000
     end=0:00:21.280000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/intro_main/part_2: create_dir 
 
 build scenes/cutscenes/intro_main/part_2/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_main/part_2
     start=0:00:21.320000
     end=0:00:25
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/intro_main/part_3: create_dir 
 
 build scenes/cutscenes/intro_main/part_3/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_main/part_3
     start=0:00:25.040000
     end=0:00:32.200000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/intro_main/part_4: create_dir 
 
 build scenes/cutscenes/intro_main/part_4/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_main/part_4
     start=0:00:32.240000
     end=0:00:42.680000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/intro_main/part_5: create_dir 
 
 build scenes/cutscenes/intro_main/part_5/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_main/part_5
     start=0:00:42.720000
     end=0:00:52.080000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/main_screen: create_dir 
 
@@ -74,35 +74,35 @@ build scenes/cutscenes/intro_level_1: create_dir
 build scenes/cutscenes/intro_level_1/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_level_1
     start=0:02:36.040000
     end=0:02:44.520000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/grab_cube: create_dir 
 
 build scenes/cutscenes/grab_cube/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/grab_cube
     start=0:02:58.080000
     end=0:03:03.040000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/play_cube/part_1: create_dir 
 
 build scenes/cutscenes/play_cube/part_1/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/play_cube/part_1
     start=0:03:13.560000
     end=0:03:22.600000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/play_cube/part_2: create_dir 
 
 build scenes/cutscenes/play_cube/part_2/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/play_cube/part_2
     start=0:03:22.640000
     end=0:03:26.200000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/cutscenes/play_cube/part_3: create_dir 
 
 build scenes/cutscenes/play_cube/part_3/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/play_cube/part_3
     start=0:03:26.400000
     end=0:04:30.280000
-    crop=770:720:103:410
+    crop=770:410:103:161
 
 build scenes/level_1/screen_0_1/part_1: create_dir 
 

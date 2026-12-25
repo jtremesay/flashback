@@ -18,9 +18,7 @@ class CropSize(BaseModel):
 
 FULL_SIZE = CropSize(width=1028, height=720)
 GAMEPLAY_SIZE = CropSize(width=822, height=FULL_SIZE.height, x=103)
-CUTSCENE_SIZE = CropSize(
-    width=770, height=GAMEPLAY_SIZE.height, x=GAMEPLAY_SIZE.x, y=410
-)
+CUTSCENE_SIZE = CropSize(width=770, height=410, x=GAMEPLAY_SIZE.x, y=161)
 
 
 class Clip(BaseModel):
