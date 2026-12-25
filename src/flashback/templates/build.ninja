@@ -1,5 +1,6 @@
 # Variables
 ## built-in variables
+VIDEO_ID = wNTnRM77XuE
 {%- if custom_vars -%}
 ## Custom variables
 {% for key, value in custom_vars.items() %}
@@ -13,19 +14,24 @@ rule create_dir
   command = mkdir -p $out
 
 rule extract_clip
-  command = ffmpeg -y -ss "$start" -to "$end" -i "$in" -an -c:v libx264 "$out"
+  command = ffmpeg -y -i "$in" -ss "$start" -to "$end" -vf "fps=25,crop=$crop" -an -c:v libx264 "$out"
 
+rule download_youtube
+  command = yt-dlp -f $format -o $out "https://www.youtube.com/watch?v=$VIDEO_ID"
 {% if rules -%}
 ## Custom rules
 {%- for rule in rules %}
 rule {{ rule.name }}
   command = {{ rule.command }}
 {% endfor -%}
-{%- endif -%}
-# Builds{% for build in builds %}
+{%- endif %}
+# Builds
+build data/reference/flashback_44k.m4a: download_youtube
+  format = 140
+
+build data/reference/flashback_720p.mp4: download_youtube
+  format = 136
+{% for build in builds %}
 build {{ build.out }}: {{ build.rule }} {{ build.deps | join(' ') }}{% if build.order_only %} || {{ build.order_only | join(' ') }}{% endif %}{% for key, value in build.vars.items() %}
     {{ key }}={{ value }}{% endfor %}
 {% endfor %}
-# Top-level build target
-build all: phony {{ top_builds | join('  ') }}
-default all

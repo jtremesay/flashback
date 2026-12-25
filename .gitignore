@@ -17,3 +17,6 @@ wheels/
 data/reference/*.m4a
 data/reference/*.mp4
 scenes/**/reference.mp4
+
+# kdenlive project files
+*.kdenlive.lock

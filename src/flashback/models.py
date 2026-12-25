@@ -6,6 +6,23 @@ from typing import Self
 from pydantic import BaseModel, Field, model_validator
 
 
+class CropSize(BaseModel):
+    width: int
+    height: int
+    x: int = 0
+    y: int = 0
+
+    def __str__(self) -> str:
+        return f"{self.width}:{self.height}:{self.x}:{self.y}"
+
+
+FULL_SIZE = CropSize(width=1028, height=720)
+GAMEPLAY_SIZE = CropSize(width=822, height=FULL_SIZE.height, x=103)
+CUTSCENE_SIZE = CropSize(
+    width=770, height=GAMEPLAY_SIZE.height, x=GAMEPLAY_SIZE.x, y=410
+)
+
+
 class Clip(BaseModel):
     start: timedelta
     end: timedelta
