@@ -3,20 +3,8 @@ VIDEO_ID = wNTnRM77XuE
 rule download_youtube
   command = yt-dlp -f $format -o $out "https://www.youtube.com/watch?v=$VIDEO_ID"
 
-rule crop_video
-  command = ffmpeg -i $in -vf "crop=$w:$h:$x:$y" -c:a copy "$out"
-
 build flashback_44k.m4a: download_youtube
   format = 140
 
 build flashback_720p.mp4: download_youtube
   format = 136
-
-build flashback_720p_cropped.mp4: crop_video flashback_720p.mp4
-  w = 822
-  h = 720
-  x = 103
-  y = 0
-
-build all: phony flashback_720p_cropped.mp4 flashback_44k.m4a
-default all
