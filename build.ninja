@@ -20,9 +20,9 @@ build data/reference/flashback_44k.m4a: download_youtube
 build data/reference/flashback_720p.mp4: download_youtube
   format = 136
 
-build scenes/cutscenes/intro_daphne: create_dir 
+build scenes/cutscenes/intro_delphine_software: create_dir 
 
-build scenes/cutscenes/intro_daphne/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_daphne
+build scenes/cutscenes/intro_delphine_software/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/intro_delphine_software
     start=0:00:02.360000
     end=0:00:12.040000
     crop=770:410:103:161
@@ -76,30 +76,30 @@ build scenes/cutscenes/intro_level_1/reference.mp4: extract_clip data/reference/
     end=0:02:44.520000
     crop=770:410:103:161
 
-build scenes/cutscenes/grab_cube: create_dir 
+build scenes/cutscenes/anim_grab_cube: create_dir 
 
-build scenes/cutscenes/grab_cube/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/grab_cube
+build scenes/cutscenes/anim_grab_cube/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/anim_grab_cube
     start=0:02:58.080000
     end=0:03:03.040000
     crop=770:410:103:161
 
-build scenes/cutscenes/play_cube/part_1: create_dir 
+build scenes/cutscenes/anim_play_cube/part_1: create_dir 
 
-build scenes/cutscenes/play_cube/part_1/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/play_cube/part_1
+build scenes/cutscenes/anim_play_cube/part_1/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/anim_play_cube/part_1
     start=0:03:13.560000
     end=0:03:22.600000
     crop=770:410:103:161
 
-build scenes/cutscenes/play_cube/part_2: create_dir 
+build scenes/cutscenes/anim_play_cube/part_2: create_dir 
 
-build scenes/cutscenes/play_cube/part_2/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/play_cube/part_2
+build scenes/cutscenes/anim_play_cube/part_2/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/anim_play_cube/part_2
     start=0:03:22.640000
     end=0:03:26.200000
     crop=770:410:103:161
 
-build scenes/cutscenes/play_cube/part_3: create_dir 
+build scenes/cutscenes/anim_play_cube/part_3: create_dir 
 
-build scenes/cutscenes/play_cube/part_3/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/play_cube/part_3
+build scenes/cutscenes/anim_play_cube/part_3/reference.mp4: extract_clip data/reference/flashback_720p.mp4 || scenes/cutscenes/anim_play_cube/part_3
     start=0:03:26.400000
     end=0:04:30.280000
     crop=770:410:103:161

@@ -6,7 +6,7 @@
         "name": "cutscenes",
         "scenes": [
           {
-            "name": "intro_daphne",
+            "name": "intro_delphine_software",
             "reference_clip": {
               "start": "PT2.36S",
               "end": "PT12.04S"
@@ -67,14 +67,14 @@
             }
           },
           {
-            "name": "grab_cube",
+            "name": "anim_grab_cube",
             "reference_clip": {
               "start": "PT2M58.08S",
               "end": "PT3M3.04S"
             }
           },
           {
-            "name": "play_cube",
+            "name": "anim_play_cube",
             "scenes": [
               {
                 "name": "part_1",
